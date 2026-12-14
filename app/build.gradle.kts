@@ -138,7 +138,7 @@ dependencies {
   androidTestImplementation(libs.androidx.junit)
   androidTestImplementation(libs.androidx.runner)
   debugImplementation(libs.androidx.compose.ui.test.manifest)
-  debugImplementation(libs.androidx.compose.ui.tooling) `\`
-  ksep(libs.androidx.room.compiler)(
+  debugImplementation(libs.androidx.compose.ui.tooling) `(`
+  ksep(libs.androidx.room.compiler) `(`
   // "ksp"(libs.moshi.kotlin.codegen)
 }
