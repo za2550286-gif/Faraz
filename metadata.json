@@ -1,0 +1,6 @@
+{
+  "name": "CorePilot",
+  "description": "Gemini-powered Android 11 command center for device controls, smart messaging, YouTube discovery, and coding and engineering assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

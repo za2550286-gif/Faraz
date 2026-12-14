@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CorePilot</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_youtube">YouTube</string>
+    <string name="nav_engineer">Engineer</string>
+    <string name="command_subtitle">Android 11 Hardware &amp; Gemini Pilot</string>
+    <string name="command_prompt_hint">Ask Gemini to toggle hardware, draft a message, search YouTube, or solve code…</string>
+    <string name="messages_subtitle">Gemini Drafts &amp; Instant Dispatch</string>
+    <string name="youtube_subtitle">Topic Architect &amp; Video Hub</string>
+    <string name="engineer_subtitle">Coding, Circuits &amp; Engineering Lab</string>
+</resources>
